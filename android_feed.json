@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-20T13:30:01Z",
+  "generated": "2026-11-23T13:30:01Z",
   "schema": 4,
   "sources": {
     "versions": "https://endoflife.date/api/android.json",
@@ -22,8 +22,8 @@
       "2026-11-05"
     ],
     "latest_spl": "2026-11-05",
-    "latest_spl_age_days": 15,
-    "latest_spl_age_months": 0.5,
+    "latest_spl_age_days": 18,
+    "latest_spl_age_months": 0.6,
     "cve_total": 215,
     "by_patch_level": {
       "2026-11-01": {
@@ -162,7 +162,7 @@
     }
   },
   "latest_spl": "2026-11-05",
-  "latest_spl_age_days": 15,
+  "latest_spl_age_days": 18,
   "history": [
     {
       "month": "2026-11-01",
@@ -187,7 +187,7 @@
     {
       "version": "17",
       "release_date": "2026-06-16",
-      "days_since_release": 157,
+      "days_since_release": 160,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -204,7 +204,7 @@
     {
       "version": "16",
       "release_date": "2025-06-10",
-      "days_since_release": 528,
+      "days_since_release": 531,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -222,7 +222,7 @@
     {
       "version": "15",
       "release_date": "2024-09-03",
-      "days_since_release": 808,
+      "days_since_release": 811,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -239,7 +239,7 @@
     {
       "version": "14",
       "release_date": "2023-10-04",
-      "days_since_release": 1143,
+      "days_since_release": 1146,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -256,7 +256,7 @@
     {
       "version": "13",
       "release_date": "2022-08-15",
-      "days_since_release": 1558,
+      "days_since_release": 1561,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -271,7 +271,7 @@
     {
       "version": "12.1",
       "release_date": "2022-03-07",
-      "days_since_release": 1719,
+      "days_since_release": 1722,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -286,7 +286,7 @@
     {
       "version": "12",
       "release_date": "2021-10-04",
-      "days_since_release": 1873,
+      "days_since_release": 1876,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -301,7 +301,7 @@
     {
       "version": "11",
       "release_date": "2020-09-08",
-      "days_since_release": 2264,
+      "days_since_release": 2267,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -316,7 +316,7 @@
     {
       "version": "10",
       "release_date": "2019-09-03",
-      "days_since_release": 2635,
+      "days_since_release": 2638,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -331,7 +331,7 @@
     {
       "version": "9",
       "release_date": "2018-08-06",
-      "days_since_release": 3028,
+      "days_since_release": 3031,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -346,7 +346,7 @@
     {
       "version": "8.1",
       "release_date": "2017-12-05",
-      "days_since_release": 3272,
+      "days_since_release": 3275,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -361,7 +361,7 @@
     {
       "version": "8.0",
       "release_date": "2017-08-21",
-      "days_since_release": 3378,
+      "days_since_release": 3381,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -376,7 +376,7 @@
     {
       "version": "7.1",
       "release_date": "2016-12-01",
-      "days_since_release": 3641,
+      "days_since_release": 3644,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -391,7 +391,7 @@
     {
       "version": "7.0",
       "release_date": "2016-08-22",
-      "days_since_release": 3742,
+      "days_since_release": 3745,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -406,7 +406,7 @@
     {
       "version": "6.0",
       "release_date": "2015-10-05",
-      "days_since_release": 4064,
+      "days_since_release": 4067,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -421,7 +421,7 @@
     {
       "version": "5.1",
       "release_date": "2015-03-01",
-      "days_since_release": 4282,
+      "days_since_release": 4285,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -436,7 +436,7 @@
     {
       "version": "5.0",
       "release_date": "2014-11-12",
-      "days_since_release": 4391,
+      "days_since_release": 4394,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -451,7 +451,7 @@
     {
       "version": "4.4w",
       "release_date": "2014-03-31",
-      "days_since_release": 4617,
+      "days_since_release": 4620,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -466,7 +466,7 @@
     {
       "version": "4.4",
       "release_date": "2013-10-31",
-      "days_since_release": 4768,
+      "days_since_release": 4771,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -481,7 +481,7 @@
     {
       "version": "4.3",
       "release_date": "2013-07-24",
-      "days_since_release": 4867,
+      "days_since_release": 4870,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -496,7 +496,7 @@
     {
       "version": "4.2",
       "release_date": "2012-11-13",
-      "days_since_release": 5120,
+      "days_since_release": 5123,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -511,7 +511,7 @@
     {
       "version": "4.1",
       "release_date": "2012-07-09",
-      "days_since_release": 5247,
+      "days_since_release": 5250,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -526,7 +526,7 @@
     {
       "version": "4.0",
       "release_date": "2011-10-18",
-      "days_since_release": 5512,
+      "days_since_release": 5515,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -541,7 +541,7 @@
     {
       "version": "3.2",
       "release_date": "2011-07-15",
-      "days_since_release": 5607,
+      "days_since_release": 5610,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -556,7 +556,7 @@
     {
       "version": "3.1",
       "release_date": "2011-05-10",
-      "days_since_release": 5673,
+      "days_since_release": 5676,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -571,7 +571,7 @@
     {
       "version": "3.0",
       "release_date": "2011-02-22",
-      "days_since_release": 5750,
+      "days_since_release": 5753,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -586,7 +586,7 @@
     {
       "version": "2.3",
       "release_date": "2010-12-06",
-      "days_since_release": 5828,
+      "days_since_release": 5831,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -601,7 +601,7 @@
     {
       "version": "2.2",
       "release_date": "2010-05-20",
-      "days_since_release": 6028,
+      "days_since_release": 6031,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -616,7 +616,7 @@
     {
       "version": "2.1",
       "release_date": "2010-01-11",
-      "days_since_release": 6157,
+      "days_since_release": 6160,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -631,7 +631,7 @@
     {
       "version": "2.0",
       "release_date": "2009-10-26",
-      "days_since_release": 6234,
+      "days_since_release": 6237,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -646,7 +646,7 @@
     {
       "version": "1.6",
       "release_date": "2009-09-15",
-      "days_since_release": 6275,
+      "days_since_release": 6278,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -661,7 +661,7 @@
     {
       "version": "1.5",
       "release_date": "2009-04-27",
-      "days_since_release": 6416,
+      "days_since_release": 6419,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -676,7 +676,7 @@
     {
       "version": "1.1",
       "release_date": "2009-02-09",
-      "days_since_release": 6493,
+      "days_since_release": 6496,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -691,7 +691,7 @@
     {
       "version": "1.0",
       "release_date": "2008-09-23",
-      "days_since_release": 6632,
+      "days_since_release": 6635,
       "latest_point_release": null,
       "latest_point_release_date": null,
       "active_support_until": null,
@@ -707,7 +707,7 @@
   "kev": {
     "matches_this_month": [],
     "match_count": 0,
-    "catalog_date": "2026-11-18T19:17:41.0354Z",
+    "catalog_date": "2026-11-23T12:54:37.9646Z",
     "android_entries_total": 18
   },
   "urgency": "elevated",
